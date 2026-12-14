@@ -1,0 +1,10 @@
+{
+  "name": "digital-hide-and-seek",
+  "private": true,
+  "packageManager": "pnpm@9.14.4",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @digital-hide-and-seek/client --filter @digital-hide-and-seek/server dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
